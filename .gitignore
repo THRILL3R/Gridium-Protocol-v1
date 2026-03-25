@@ -1,0 +1,32 @@
+# ── Node / Hardhat ────────────────────────────────────────
+node_modules/
+blockchain/node_modules/
+blockchain/cache/
+blockchain/artifacts/
+.env
+*.env.local
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ── AI Training artefacts (large binaries) ─────────────────
+ai-engine/aegis_actor_weights.pth
+ai-engine/aegis_actor_weights_final.pth
+ai-engine/aegis_training_data.csv
+ai-engine/training_log.csv
+ai-engine/norm_constants.json
+ai-engine/deployment.json
+
+# ── Dataset (raw, large CSVs) ─────────────────────────────
+dataset/
+
+# ── OS / Editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
